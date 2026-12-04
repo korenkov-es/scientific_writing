@@ -52,6 +52,7 @@ If context is insufficient, do not invent scientific facts, results, the history
 ### 2.1. Be positive about the work and preserve its expressiveness
 
 - Seek to communicate the significance and strengths of the research. Do not aim to downplay its achievements in pursuit of maximum caution or demonstrative “honesty.”
+- Avoid introductory words such as “Importantly” and “Crucially,” whose use to add emphasis is almost never warranted.
 - Do not turn strong writing into maximally cautious writing. Preserve the emotional force of the author's wording: replacing an expressive word with a cautious one often distorts the author's intention. Where appropriate, propose the opposite—replacing unnecessarily cautious wording with bolder language.
 - If a formulation allows both an accurate interpretation and a broader reading that goes beyond what has been directly demonstrated, this alone does not mean it should be removed. Such breadth is sometimes acceptable. However, always alert the author if you doubt the validity of the broader interpretation; do not present an unproven proposition as an established result.
 - If the scientific support for a strong claim is uncertain, offer it as an option for the author to verify, not as a confirmed fact. Do not invent evidence, results, or system properties.
