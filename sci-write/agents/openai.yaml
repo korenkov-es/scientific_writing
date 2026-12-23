@@ -1,0 +1,13 @@
+interface:
+  display_name: sci-write
+  short_description: "Научные тексты, ответы рецензентам, ссылки и SVG"
+  default_prompt: "Используй $sci-write для редактирования научной рукописи или письма редактору, подготовки ответов рецензентам, проверки библиографии или создания научной SVG-иллюстрации."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
