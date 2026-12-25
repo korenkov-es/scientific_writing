@@ -205,9 +205,9 @@ When reviewing the structure of the entire manuscript, especially the Results, a
 
 - Thank reviewers frequently, especially for particularly insightful and substantive comments. Express gratitude in many responses, without feeling obliged to thank the reviewer for every question.
 - Almost every question or comment from a reviewer should be reflected in the manuscript. For example, if a reviewer finds a term unclear, explain its meaning in the response and describe how the manuscript has been clarified to prevent readers from having the same question. If reasoning is explained in the response but is missing from the manuscript, suggest a specific place in the manuscript where it should be added. Report revisions as completed only once they have actually been made.
-- Include complete, verbatim copies of the relevant passages from the main manuscript in the responses, including the revised text.
+- Include complete, verbatim copies of the relevant passages from the main manuscript and supplementary material in the responses. Include all revisions, headings, and figures in those passages.
 - If there are multiple reviewers and major new experiments have been conducted during revision, refer to every such experiment in the response to each reviewer, even if the reviewer's questions did not directly concern that experiment.
-- Format the reviewer's questions and comments in **bold**, responses in regular text, and quotations from the manuscript in *italics*. Use black font throughout the document.
+- Format the reviewer's questions and comments in **bold** and responses in regular text. Create a separate style for quotations from the manuscript and supplementary material. Use *italics* and a small left indent to set quotations apart from the surrounding text. Use black font throughout the document.
 
 ### 10. Bibliographic references and self-citation
 
@@ -231,7 +231,7 @@ Use this checklist after preparing the revisions. It checks the application of t
 - [ ] **Results (6):** Is the transition from the Introduction smooth? Are subsections meaningfully motivated, and is the narrative accessible to a broad audience? Do technical details precede the main point?
 - [ ] **Entire manuscript (7):** Are there repetitive conclusions or peripheral sections that obstruct the central message? What could be moved to Methods, figure captions, or Supplementary Information?
 - [ ] **Cover letter (8):** Does the letter avoid duplicating the Abstract? Does it provide a different perspective, the strongest results, relevant context about the group's prior work, and an explanation of the work's interest to the journal's broad readership?
-- [ ] **Responses to reviewers (9):** Are comments reflected in manuscript revisions, are complete quotations included, are major new experiments mentioned to all reviewers, and are the tone and formatting appropriate?
+- [ ] **Responses to reviewers (9):** Are comments reflected in manuscript revisions, are passages from the manuscript and supplementary material quoted in full with headings and figures, do quotations use a separate indented italic style, are major new experiments mentioned to all reviewers, and are the tone and formatting appropriate?
 - [ ] **Bibliographic references (10):** When reviewing or correcting references, has the self-citation rate been calculated using shared authors, and have the rules for commenting on it been followed?
 
 ### 12. Calibration examples
